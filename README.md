@@ -23,7 +23,7 @@ AI 应用架构师，做金融场景的大模型落地。
 
 | 仓库 | 点评 | ⭐ | 语言 | 最后更新 |
 | --- | --- | --- | --- | --- |
-| [ching7/BiliMusic](https://github.com/ching7/BiliMusic) | BiliMusic，免登录的bilibili音乐播放器。 | 0 | — | 今天 |
+| [ching7/BiliMusic](https://github.com/ching7/BiliMusic) | BiliMusic，免登录的bilibili音乐播放器。 | 0 | ArkTS | 今天 |
 | [ching7/person-bot](https://github.com/ching7/person-bot) | 跑在自己电脑上的飞书值班助手：把同事的请求交给本机 AI 编程 CLI 处理 | 0 | Python | 今天 |
 | [ching7/hongguoTV](https://github.com/ching7/hongguoTV) | 安卓 TV 红果短剧客户端 | 0 | — | 2 周前 |
 | [ching7/blog_sources](https://github.com/ching7/blog_sources) | 个人博客源码，Astro 搭的 | 0 | Astro | 3 周前 |
