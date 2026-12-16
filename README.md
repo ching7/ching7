@@ -13,16 +13,8 @@ AI 应用架构师，做金融场景的大模型落地。
 
 带过 40+ 人的团队，看到白板就想画架构图，算是职业病。
 
-再往下是数据画像、写过的代码、star 了但还没看完的仓库，以及过往项目。
+再往下是写过的代码、数据画像、star 了但还没看完的仓库，以及过往项目。
 <!--END_SECTION:narrative-->
-
-## 📊 数据画像
-
-<!--START_SECTION:stats-->
-<img src="https://streak-stats.demolab.com/?user=ching7&theme=solarized-light&hide_border=true&locale=zh_CN" />
-
-<img src="https://ghchart.rshah.org/859900/ching7" alt="ching7's contribution graph" />
-<!--END_SECTION:stats-->
 
 ## 🗂 我的项目
 
@@ -31,12 +23,20 @@ AI 应用架构师，做金融场景的大模型落地。
 
 | 仓库 | 点评 | ⭐ | 语言 | 最后更新 |
 | --- | --- | --- | --- | --- |
-| [ching7/ppt2video](https://github.com/ching7/ppt2video) | PPT 转 MP4 小工具，TTS + FFmpeg 拼出来的，意外多人 star | 38 | Java | 6 个月前 |
-| [ching7/prompt-me](https://github.com/ching7/prompt-me) | 一个基于福格行为模型（B=MAP）的行为操作系统，通过记录、提示、分析和AI教练，帮助用户把目标变成持续行动，最终形成习惯与自律 | 1 | JavaScript | 6 个月前 |
-| [ching7/ai-roundtable](https://github.com/ching7/ai-roundtable) | Chrome 扩展，实现真正的 AI 圆桌会议。还支持让单个 AI 扮演多个内置角色自我互评 | 1 | JavaScript | 6 个月前 |
-| [ching7/smartisan-mall-simple](https://github.com/ching7/smartisan-mall-simple) | Vue 练手 — 锤子科技官网仿写 | 1 | Vue | 4 年前 |
-| [ching7/fastDFSStudy](https://github.com/ching7/fastDFSStudy) | FastDFS 上传下载 demo，分布式存储入门时的笔记 | 1 | Java | 5 年前 |
+| [ching7/person-bot](https://github.com/ching7/person-bot) | 跑在自己电脑上的飞书值班助手：把同事的请求交给本机 AI 编程 CLI 处理 | 0 | Python | 今天 |
+| [ching7/BiliMusic](https://github.com/ching7/BiliMusic) | BiliMusic，免登录的bilibili音乐播放器。 | 0 | — | 今天 |
+| [ching7/hongguoTV](https://github.com/ching7/hongguoTV) | 安卓 TV 红果短剧客户端 | 0 | — | 2 周前 |
+| [ching7/blog_sources](https://github.com/ching7/blog_sources) | 个人博客源码，Astro 搭的 | 0 | Astro | 3 周前 |
+| [ching7/kitty-tools](https://github.com/ching7/kitty-tools) | 纯原生 macOS 菜单栏效率工具：剪贴板历史、翻译（划词 / 截图翻译 / 大模型流式）、启动器、截图标注与长截图。Swift 6 + SwiftUI / AppKit，零第三方依赖，Apple 芯片，macOS 15+。 | 0 | — | 1 个月前 |
 <!--END_SECTION:my-repos-->
+
+## 📊 数据画像
+
+<!--START_SECTION:stats-->
+<img src="https://streak-stats.demolab.com/?user=ching7&theme=solarized-light&hide_border=true&locale=zh_CN" />
+
+<img src="https://ghchart.rshah.org/859900/ching7" alt="ching7's contribution graph" />
+<!--END_SECTION:stats-->
 
 ## ⭐ 精选收藏
 

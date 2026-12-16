@@ -55,9 +55,10 @@ export function matchRepos(cache, cfg, { kind, options = {} }) {
 
   if (cfg.uncategorized_strategy === 'include') {
     const comments = cfg.uncategorized_comments ?? {};
+    const excluded = new Set(cfg.uncategorized_exclude ?? []);
     let leftover = filteredCache
-      .filter(r => !referenced.has(r[lookupKey]))
-      .map(r => ({ ...r, comment: comments[r[lookupKey]] ?? '' }));
+      .filter(r => !referenced.has(r[lookupKey]) && !excluded.has(r[lookupKey]))
+      .map(r => ({ ...r, comment: comments[r[lookupKey]] ?? r.description ?? '' }));
     if (leftover.length > 0) {
       const leftoverSortKey = cfg.uncategorized_sort ?? sort;
       const leftoverSortFn = SORTERS[leftoverSortKey] ?? sortFn;

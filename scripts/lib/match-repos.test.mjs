@@ -132,3 +132,22 @@ test('matchRepos: pin overrides sort', () => {
   const result = matchRepos(cache, cfg, { kind: 'owned', options: { sort: 'stars_desc' } });
   assert.equal(result[0].repos[0].name, 'a');
 });
+
+test('matchRepos: uncategorized sorted by push time, excludes listed repos, falls back to description', () => {
+  const cache = [
+    { full_name: 'ching7/old',  name: 'old',  stargazers_count: 9, pushed_at: '2026-01-01T00:00:00Z', language: 'Go', archived: false, fork: false, topics: [], html_url: '', description: 'old desc' },
+    { full_name: 'ching7/new',  name: 'new',  stargazers_count: 0, pushed_at: '2026-06-01T00:00:00Z', language: 'Go', archived: false, fork: false, topics: [], html_url: '', description: 'new desc' },
+    { full_name: 'ching7/self', name: 'self', stargazers_count: 0, pushed_at: '2026-07-01T00:00:00Z', language: 'Go', archived: false, fork: false, topics: [], html_url: '', description: '' },
+  ];
+  const cfg = {
+    uncategorized_strategy: 'include',
+    uncategorized_sort: 'updated_desc',
+    uncategorized_exclude: ['self'],
+    uncategorized_comments: { old: '手写点评' },
+    categories: [],
+  };
+  const [group] = matchRepos(cache, cfg, { kind: 'owned' });
+  assert.deepEqual(group.repos.map(r => r.name), ['new', 'old']);
+  assert.equal(group.repos[0].comment, 'new desc');
+  assert.equal(group.repos[1].comment, '手写点评');
+});

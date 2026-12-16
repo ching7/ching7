@@ -13,8 +13,14 @@ AI 应用架构师，做金融场景的大模型落地。
 
 带过 40+ 人的团队，看到白板就想画架构图，算是职业病。
 
-再往下是数据画像、写过的代码、star 了但还没看完的仓库，以及过往项目。
+再往下是写过的代码、数据画像、star 了但还没看完的仓库，以及过往项目。
 <!--END_SECTION:narrative-->
+
+## 🗂 我的项目
+
+<!--START_SECTION:my-repos-->
+_(待 GitHub Action 渲染)_
+<!--END_SECTION:my-repos-->
 
 ## 📊 数据画像
 
@@ -23,12 +29,6 @@ AI 应用架构师，做金融场景的大模型落地。
 
 <img src="https://ghchart.rshah.org/859900/ching7" alt="ching7's contribution graph" />
 <!--END_SECTION:stats-->
-
-## 🗂 我的项目
-
-<!--START_SECTION:my-repos-->
-_(待 GitHub Action 渲染)_
-<!--END_SECTION:my-repos-->
 
 ## ⭐ 精选收藏
 

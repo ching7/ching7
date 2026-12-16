@@ -4,8 +4,10 @@ my_repos:
   uncategorized_strategy: include
   uncategorized_title: 其他探索
   uncategorized_max: 5
-  uncategorized_sort: stars_desc
+  uncategorized_sort: updated_desc
+  uncategorized_exclude: [ching7]   # 主页仓库自己每天被 Action 推送，不排除会常驻第一
   uncategorized_comments:
+    blog_sources: 个人博客源码，Astro 搭的
     ppt2video: PPT 转 MP4 小工具，TTS + FFmpeg 拼出来的，意外多人 star
     smartisan-mall-simple: Vue 练手 — 锤子科技官网仿写
     fastDFSStudy: FastDFS 上传下载 demo，分布式存储入门时的笔记
