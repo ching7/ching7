@@ -23,8 +23,8 @@ AI 应用架构师，做金融场景的大模型落地。
 
 | 仓库 | 点评 | ⭐ | 语言 | 最后更新 |
 | --- | --- | --- | --- | --- |
-| [ching7/person-bot](https://github.com/ching7/person-bot) | 跑在自己电脑上的飞书值班助手：把同事的请求交给本机 AI 编程 CLI 处理 | 0 | Python | 今天 |
-| [ching7/BiliMusic](https://github.com/ching7/BiliMusic) | BiliMusic，免登录的bilibili音乐播放器。 | 0 | ArkTS | 6 天前 |
+| [ching7/person-bot](https://github.com/ching7/person-bot) | 跑在自己电脑上的飞书值班助手：把同事的请求交给本机 AI 编程 CLI 处理 | 0 | Python | 1 天前 |
+| [ching7/BiliMusic](https://github.com/ching7/BiliMusic) | BiliMusic，免登录的bilibili音乐播放器。 | 0 | ArkTS | 1 周前 |
 | [ching7/hongguoTV](https://github.com/ching7/hongguoTV) | 安卓 TV 红果短剧客户端 | 0 | — | 3 周前 |
 | [ching7/blog_sources](https://github.com/ching7/blog_sources) | 个人博客源码，Astro 搭的 | 0 | Astro | 4 周前 |
 | [ching7/kitty-tools](https://github.com/ching7/kitty-tools) | 纯原生 macOS 菜单栏效率工具：剪贴板历史、翻译（划词 / 截图翻译 / 大模型流式）、启动器、截图标注与长截图。Swift 6 + SwiftUI / AppKit，零第三方依赖，Apple 芯片，macOS 15+。 | 0 | — | 1 个月前 |
@@ -112,6 +112,6 @@ _(暂无内容)_
 ---
 
 <!--START_SECTION:footer-->
-_Last updated by GitHub Action · 2026-12-22_
+_Last updated by GitHub Action · 2026-12-23_
 <!--END_SECTION:footer-->
 </content>
